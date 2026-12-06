@@ -77,12 +77,12 @@ Je conçois des applications de bout en bout : de la **donnée** (ETL, analyse, 
 
 | Projet | Description | Stack |
 |---|---|---|
-| 📰 **[ALM News Intelligence](https://github.com/Mouhlal/ALM_Insight_AI)** | Plateforme IA pour le journal *Aujourd'hui Le Maroc* : recherche sémantique vectorielle et assistant RAG anti-hallucination | React, FastAPI, PostgreSQL, Qdrant, Docker |
+| 📰 **[ALM News Intelligence](https://github.com/Mouhlal/ALM_Insight_AI)** | Plateforme IA pour le journal *Aujourd'hui Le Maroc* : recherche sémantique vectorielle et assistant RAG avec mécanismes de réduction des hallucinations | React, FastAPI, PostgreSQL, Qdrant, Docker |
+| 🛡️ **[FraudShield](https://github.com/Mouhlal/Fraud-Shield-)** | Plateforme de détection de fraudes financières : Random Forest + Isolation Forest, score de risque et explicabilité SHAP | Python, Scikit-learn, SHAP, Django REST, React, PostgreSQL, Docker |
 | 🏥 **[MediOrient AI](https://github.com/Mouhlal/MediGraph-AI)** | Système multi-agents de pré-orientation clinique | LangGraph, FastAPI, SQLite, React |
 | 📊 **[DataPulse AI](https://github.com/Mouhlal/DataPulse-Ai)** | Plateforme d'analyse e-commerce : Pandas, ML et RAG | Django, React, Pandas, Scikit-learn, Gemini |
 | 🧪 **[AI Data Analyst](https://github.com/Mouhlal/REPO)** | Plateforme no-code d'analyse de données et de ML | Django REST, Pandas, Scikit-learn, React |
 | 🛒 **[Nutstree.ma](https://nutstree.ma)** | E-commerce déployé en production (freelance) | Full-stack |
-
 ---
 
 ## 💼 Expérience
